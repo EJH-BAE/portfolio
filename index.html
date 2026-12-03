@@ -247,15 +247,17 @@
         color: #cbd6c6;
       }
 
-      .monogram {
+      .profile-photo {
         position: relative;
         z-index: 1;
-        margin: 0 0 5px -7px;
-        color: var(--green);
-        font-size: 108px;
-        font-weight: 750;
-        letter-spacing: -0.14em;
-        line-height: 0.8;
+        width: 144px;
+        height: 144px;
+        align-self: center;
+        border: 4px solid rgb(184 238 112 / 82%);
+        border-radius: 50%;
+        background: #e8eee1;
+        object-fit: cover;
+        box-shadow: 0 0 0 8px rgb(184 238 112 / 10%);
       }
 
       .profile-card-bottom {
@@ -408,19 +410,11 @@
         background: var(--forest);
       }
 
-      .wave {
-        display: flex;
-        height: 112px;
-        align-items: center;
-        gap: 5px;
-        transform: rotate(-7deg);
-      }
-
-      .wave i {
-        width: 5px;
-        height: var(--h);
-        border-radius: 5px;
-        background: var(--green);
+      .project-art img {
+        width: 100%;
+        height: 100%;
+        min-height: inherit;
+        object-fit: cover;
       }
 
       .art-caption {
@@ -441,24 +435,21 @@
         min-height: 112px;
         place-items: center;
         margin: 4px 0 14px;
-        font-family: var(--mono);
-        font-size: 30px;
-        font-weight: 700;
-        letter-spacing: -0.08em;
+        overflow: hidden;
+      }
+
+      .project-stamp img {
+        width: 100%;
+        height: 112px;
+        object-fit: contain;
       }
 
       .stamp-copix {
-        background: #e8eee1;
-        color: #31483a;
+        background: #eef0f4;
       }
 
       .stamp-vexton {
-        background: #282b2a;
-        color: #e4efcf;
-      }
-
-      .stamp-vexton span {
-        color: var(--green);
+        background: #111820;
       }
 
       .about-grid {
@@ -606,8 +597,9 @@
           min-height: 220px;
         }
 
-        .monogram {
-          font-size: 88px;
+        .profile-photo {
+          width: 120px;
+          height: 120px;
         }
 
         .section {
@@ -754,7 +746,14 @@
         </div>
         <aside class="profile-card" aria-label="KINTA 프로필">
           <div class="profile-card-top"><span>STUDENT BUILDER</span><span>SEOUL, KR</span></div>
-          <div class="monogram" aria-hidden="true">K.</div>
+          <img
+            class="profile-photo"
+            src="https://avatars.githubusercontent.com/u/127021041?v=4"
+            alt="Bae Juhan의 GitHub 프로필 사진"
+            width="144"
+            height="144"
+            fetchpriority="high"
+          />
           <div class="profile-card-bottom">
             <span>작은 아이디어를<br />작동하는 것으로.</span><span>BUILD / LEARN</span>
           </div>
@@ -795,23 +794,25 @@
                   </a>
                 </div>
               </div>
-              <div class="project-art" role="img" aria-label="능동 소음 제어 오디오 파형">
-                <div class="wave" aria-hidden="true">
-                  <i style="--h: 18px"></i><i style="--h: 33px"></i><i style="--h: 55px"></i>
-                  <i style="--h: 75px"></i><i style="--h: 44px"></i><i style="--h: 28px"></i>
-                  <i style="--h: 52px"></i><i style="--h: 88px"></i><i style="--h: 110px"></i>
-                  <i style="--h: 68px"></i><i style="--h: 35px"></i><i style="--h: 60px"></i>
-                  <i style="--h: 94px"></i><i style="--h: 72px"></i><i style="--h: 43px"></i>
-                  <i style="--h: 26px"></i><i style="--h: 47px"></i><i style="--h: 70px"></i>
-                  <i style="--h: 38px"></i><i style="--h: 20px"></i>
-                </div>
-                <div class="art-caption"><span>REFERENCE → CONTROL</span><span>48 kHz</span></div>
+              <div class="project-art">
+                <img
+                  src="https://github.com/user-attachments/assets/c7fbccea-b1cd-45f7-bd50-b1175c396cad"
+                  alt="softANC 저장소 README에 등록된 프로젝트 이미지"
+                  loading="lazy"
+                />
+                <div class="art-caption"><span>SOFTANC · PROJECT VISUAL</span><span>FxLMS / TCN</span></div>
               </div>
             </article>
 
             <article class="project">
               <span class="project-category">02 — DESKTOP · LOCAL AI</span>
-              <div class="project-stamp stamp-copix" aria-hidden="true">COPIX / AGENT</div>
+              <div class="project-stamp stamp-copix">
+                <img
+                  src="https://raw.githubusercontent.com/copixdev/copix-desktop/8f668541b51dc5bf2926e404a153a7a7944a39dc/icon.png"
+                  alt="Copix 로고"
+                  loading="lazy"
+                />
+              </div>
               <h3>Copix Desktop</h3>
               <p class="project-description">
                 Ollama 기반 로컬 코딩 에이전트. 코드와 파일을 내 컴퓨터에 둔 채 AI와 함께
@@ -834,7 +835,13 @@
 
             <article class="project">
               <span class="project-category">03 — DEVELOPER TOOL · LOCAL AI</span>
-              <div class="project-stamp stamp-vexton" aria-hidden="true">V<span>.</span></div>
+              <div class="project-stamp stamp-vexton">
+                <img
+                  src="https://raw.githubusercontent.com/EJH-BAE/Vexton_AI/227fc47529c8050dc26a97258b6bfc8b000b0f73/init_/vexton-logo%20(2).png"
+                  alt="Vexton AI 로고"
+                  loading="lazy"
+                />
+              </div>
               <h3>Vexton AI</h3>
               <p class="project-description">
                 Ollama를 사용하는 로컬 AI 코딩 에이전트. 웹 채팅에서 프롬프트로 코드를 만들고,

@@ -10,3 +10,11 @@ Personal portfolio for GitHub Pages. The site is a static, dependency-free page.
 4. When deployment finishes, visit `https://ejh-bae.github.io/portfolio/`.
 
 The portfolio is maintained in [`index.html`](./index.html).
+
+## Images
+
+- Profile photo: GitHub profile image for [@EJH-BAE](https://github.com/EJH-BAE).
+- Copix and Vexton logos: image files from their linked GitHub repositories.
+- softANC visual: the project image embedded in the [softANC README](https://github.com/EJH-BAE/softANC).
+
+These are loaded from their original public GitHub URLs.
