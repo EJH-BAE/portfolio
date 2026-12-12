@@ -2029,6 +2029,22 @@
       @media (forced-colors: active), print {
         .kinta-tracer { display: none; }
       }
+      .work-stream .project-copy .project-evidence {
+        margin-top: 10px;
+        padding-inline-start: 10px;
+        border-inline-start: 2px solid #9abd98;
+      }
+      .project-evidence strong { color: var(--forest); }
+      .award-proof {
+        display: table;
+        min-height: 26px;
+        margin-top: 3px;
+        color: var(--forest);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        font-size: 11px;
+        line-height: 26px;
+      }
     </style>
   </head>
   <body>
@@ -2164,15 +2180,21 @@
                 <div class="project-copy">
                   <h3>softANC</h3>
                   <p>
-                    An experimental macOS active-noise-control system for wired headphones. A
-                    normalized FxLMS controller generates the control signal; a causal TCN predicts
-                    the near-future reference and provides validated control parameters. The model
-                    does not synthesize the anti-noise waveform.
+                    I’m exploring how a Mac and two microphones can reduce noise in wired headphones.
+                    I tested the controller in simulation; real-world noise reduction still needs
+                    hardware measurements.
+                  </p>
+                  <p class="project-evidence">
+                    <strong>How it works:</strong> An adaptive filter generates the anti-noise signal.
+                    A neural network predicts incoming noise and helps tune the filter.
                   </p>
                   <div class="project-tools"><span>Python</span><span>PyTorch</span><span>ONNX Runtime</span><span>DSP</span></div>
                   <div class="project-links">
                     <a class="text-link" href="https://github.com/EJH-BAE/softANC" target="_blank" rel="noreferrer">
-                      View repository <span class="arrow">↗</span>
+                      View repository <span class="arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a class="text-link" href="https://github.com/EJH-BAE/softANC#quick-start-offline-verification" target="_blank" rel="noreferrer">
+                      Offline self-test <span class="arrow" aria-hidden="true">↗</span>
                     </a>
                   </div>
                 </div>
@@ -2185,9 +2207,12 @@
                 </div>
                 <div class="project-image project-image-logo project-image-copix" data-image-fallback="Copix">
                   <img
-                    src="https://raw.githubusercontent.com/copixdev/copix-desktop/8f668541b51dc5bf2926e404a153a7a7944a39dc/icon.png"
+                    src="assets/copix-icon.webp"
                     alt="Copix Desktop logo"
+                    width="480"
+                    height="480"
                     loading="lazy"
+                    decoding="async"
                   />
                 </div>
                 <div class="project-copy">
@@ -2196,6 +2221,10 @@
                     A local coding agent powered by Ollama. Copix keeps project files on the machine
                     and pairs chat with inline code diffs that can be reviewed, accepted, or rejected.
                   </p>
+                  <p class="project-evidence">
+                    <strong>My contribution:</strong> I built the shared theme layer for Paper, Glass, and
+                    Terminal, including Korean font fallbacks and support for reduced-motion settings.
+                  </p>
                   <div class="project-tools"><span>Ollama</span><span>Code-OSS</span><span>Desktop</span></div>
                   <div class="project-links">
                     <a class="text-link" href="https://github.com/copixdev/copix-desktop" target="_blank" rel="noreferrer">
@@ -2203,6 +2232,9 @@
                     </a>
                     <a class="text-link" href="https://copixdev.github.io" target="_blank" rel="noreferrer">
                       Website <span class="arrow">↗</span>
+                    </a>
+                    <a class="text-link" href="https://github.com/copixdev/copix-desktop/pull/5" target="_blank" rel="noreferrer">
+                      My merged PR <span class="arrow" aria-hidden="true">↗</span>
                     </a>
                   </div>
                 </div>
@@ -2353,7 +2385,10 @@
             <div class="award">
               <span class="award-year">2026</span>
               <span class="award-event">International Robot Olympiad Korea Open · Daejeon</span>
-              <span class="award-result"><strong>1st</strong> AI Football</span>
+              <span class="award-result">
+                <strong>1st</strong> AI Football
+                <a class="award-proof" href="https://www.iroc.org/notice/13047?l=ko&amp;listStyle=viewer&amp;order_type=desc&amp;sort_index=regdate" target="_blank" rel="noreferrer">Official results <span aria-hidden="true">↗</span></a>
+              </span>
             </div>
             <div class="award">
               <span class="award-year">2026</span>
